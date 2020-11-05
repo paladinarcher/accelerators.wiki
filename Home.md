@@ -12,5 +12,5 @@ This wiki is the main source of documentation for **developers** working with (o
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[image]] | [[image]] | [[image]] | [[image]] |
 | [About Accelerators](Accelerators-overview) | [Project & Community]()       | [Setup Guide](Setting-up-Accelerators) | [Technical Documentation](Accelerators-technical-documentation)|
-| Introducing Accelerators - why we build them and what they do | About the open-source project, our community and how to contribute | A step-by-step guide to running Accelerators | Detailed technical documentation on Accelerators and its six sub-systems |
+| Introducing Accelerators - why we build them and what they do | About the open-source project, our community and how to contribute | A step-by-step guide to running Accelerators | Detailed technical documentation on Accelerators |
 
